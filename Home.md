@@ -7,3 +7,4 @@ Easy Problems:
 2. [A Very Big Sum](https://github.com/Dimitvp/HackerRankExercices/wiki/A-Very-Big-Sum)
 3. [Diagonal Difference](https://github.com/Dimitvp/HackerRankExercices/wiki/Diagonal-Difference)
 4. [Plus Minus](https://github.com/Dimitvp/HackerRankExercices/wiki/Plus-Minus)
+5. [Staircase] (https://github.com/Dimitvp/HackerRankExercices/wiki/Staircase)
