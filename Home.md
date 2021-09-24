@@ -10,3 +10,4 @@ Easy Problems:
 5. [Staircase](https://github.com/Dimitvp/HackerRankExercices/wiki/Staircase)
 6. [Mini-Max Sum](https://github.com/Dimitvp/HackerRankExercices/wiki/Mini-Max-Sum)
 7. [Birthday Cake Candles](https://github.com/Dimitvp/HackerRankExercices/wiki/Birthday-Cake-Candles)
+8. [Time Conversion](https://github.com/Dimitvp/HackerRankExercices/wiki/Time-Conversion)
