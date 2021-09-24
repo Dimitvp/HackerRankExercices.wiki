@@ -8,3 +8,4 @@ Easy Problems:
 3. [Diagonal Difference](https://github.com/Dimitvp/HackerRankExercices/wiki/Diagonal-Difference)
 4. [Plus Minus](https://github.com/Dimitvp/HackerRankExercices/wiki/Plus-Minus)
 5. [Staircase](https://github.com/Dimitvp/HackerRankExercices/wiki/Staircase)
+6. [Mini-Max Sum](https://github.com/Dimitvp/HackerRankExercices/wiki/Mini-Max-Sum)
